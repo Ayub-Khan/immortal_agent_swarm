@@ -1,0 +1,13 @@
+---
+name: {{skill-name}}
+description: |
+  {{skill-description}}
+  
+  Use when: {{trigger-conditions}}
+metadata:
+  swarm_category: {{category}}
+---
+
+# {{Skill Name}}
+
+{{Content following Kimi skill-creator best practices}}

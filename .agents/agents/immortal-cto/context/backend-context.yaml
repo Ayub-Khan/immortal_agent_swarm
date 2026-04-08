@@ -1,0 +1,22 @@
+# Backend Context Template
+# Replace with your project's backend architecture, tech stack, and app structure
+
+version: "1.0"
+last_updated: "YYYY-MM-DD"
+project: "[PROJECT_NAME]"
+
+# Example structure — adapt to your needs:
+# tech_stack:
+#   language: Python
+#   framework: Django/FastAPI/etc
+#   database: PostgreSQL
+#
+# apps:
+#   - name: app_name
+#     models: []
+#     services: []
+
+tech_stack: {}
+apps: []
+key_services: []
+environment_variables: []

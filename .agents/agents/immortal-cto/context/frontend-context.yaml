@@ -1,0 +1,22 @@
+# Frontend Context Template
+# Replace with your project's frontend architecture, components, and state management
+
+version: "1.0"
+last_updated: "YYYY-MM-DD"
+project: "[PROJECT_NAME]"
+
+# Example structure — adapt to your needs:
+# tech_stack:
+#   framework: React/Vue/Angular/etc
+#   language: TypeScript/JavaScript
+#   state_management: Redux/Zustand/etc
+#
+# routes:
+#   - path: /
+#     component: HomePage
+#     auth_required: false
+
+tech_stack: {}
+routes: []
+components: []
+state_management: {}

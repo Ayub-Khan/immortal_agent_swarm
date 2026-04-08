@@ -1,0 +1,23 @@
+# Database Schema Template
+# Replace with your project's tables, relationships, and indexes
+
+version: "1.0"
+last_updated: "YYYY-MM-DD"
+project: "[PROJECT_NAME]"
+
+# Example structure — adapt to your needs:
+# tables:
+#   - name: table_name
+#     columns:
+#       - name: id
+#         type: UUID/Integer/etc
+#         constraints: [primary_key]
+#     relationships:
+#       - target: other_table
+#         type: foreign_key
+#         column: other_id
+#     indexes: []
+
+tables: []
+relationships: []
+indexes: []

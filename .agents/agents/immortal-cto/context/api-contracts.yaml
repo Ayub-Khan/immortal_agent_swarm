@@ -1,0 +1,22 @@
+# API Contracts Template
+# Replace with your project's API endpoints, request/response schemas, and version info
+
+version: "1.0"
+last_updated: "YYYY-MM-DD"
+project: "[PROJECT_NAME]"
+
+# Example structure — adapt to your needs:
+# endpoints:
+#   - path: /api/v1/resource
+#     method: GET
+#     request: {}
+#     response: {}
+#     auth_required: true
+
+endpoints: []
+
+schemas: {}
+
+versioning:
+  current: "v1"
+  supported: ["v1"]

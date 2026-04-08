@@ -1,0 +1,21 @@
+# Shared Patterns Template
+# Replace with your project's design patterns, conventions, and best practices
+
+version: "1.0"
+last_updated: "YYYY-MM-DD"
+project: "[PROJECT_NAME]"
+
+# Example structure — adapt to your needs:
+# patterns:
+#   - name: repository_pattern
+#     description: Data access abstraction
+#     used_in: [apps]
+#
+# anti_patterns:
+#   - name: n_plus_one
+#     description: Unintentional query proliferation
+#     prevention: Use select_related/prefetch_related
+
+patterns: []
+anti_patterns: []
+coding_standards: {}

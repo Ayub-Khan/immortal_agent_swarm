@@ -1,0 +1,30 @@
+# Git Ignore for Immortal Agent Swarm
+
+# Ignore project directories - these are separate repositories
+/data/
+/kimi-cli/
+/ornge-backend/
+/ornge-frontend/
+
+# Ignore sensitive files
+*.pem
+*.key
+.env
+.env.*
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.log
+logs/

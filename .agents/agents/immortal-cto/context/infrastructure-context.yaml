@@ -1,0 +1,20 @@
+# Infrastructure Context Template
+# Replace with your project's deployment, CI/CD, and infrastructure setup
+
+version: "1.0"
+last_updated: "YYYY-MM-DD"
+project: "[PROJECT_NAME]"
+
+# Example structure — adapt to your needs:
+# hosting:
+#   platform: AWS/GCP/Azure/etc
+#   compute: EC2/ECS/Kubernetes/etc
+#
+# ci_cd:
+#   provider: GitHub Actions/GitLab CI/etc
+#   pipelines: []
+
+hosting: {}
+ci_cd: {}
+environment_variables: {}
+feature_flags: []
